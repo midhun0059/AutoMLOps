@@ -1,0 +1,4 @@
+# Optional full native ML dependencies for x86_64 / Windows 11 / standard Linux
+-r requirements.txt
+scikit-learn>=1.4.0
+xgboost>=2.0.0
